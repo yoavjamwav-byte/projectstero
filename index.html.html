@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Persahabatan Sejati - Yoav & Sharon</title>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Playfair+Display:ital,wght@0,600;1,600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Dekorasi Bunga & Love Melayang di Background -->
+  <div class="floating-bg" aria-hidden="true">
+    <span class="deco d1">🌸</span>
+    <span class="deco d2">💖</span>
+    <span class="deco d3">🌷</span>
+    <span class="deco d4">🤍</span>
+    <span class="deco d5">🌺</span>
+    <span class="deco d6">💕</span>
+    <span class="deco d7">🌹</span>
+    <span class="deco d8">✨</span>
+  </div>
+
+  <!-- Container Utama (Bisa di-swipe ke atas) -->
+  <main class="snap-container">
+
+    <!-- SLIDE 1: SURAT PEMBUKA -->
+    <section class="slide slide-1">
+      <p class="hint-text">Klik amplop untuk membuka surat 💌</p>
+
+      <div class="envelope-wrapper" id="envelope" onclick="bukaSurat()">
+        <div class="envelope-back"></div>
+        
+        <!-- Kertas Surat di Dalam -->
+        <div class="letter-paper">
+          <p class="quote-fade-up">
+            "tidak ada yang lebih berharga di dunia ini selain persahabatan sejati"
+          </p>
+        </div>
+
+        <div class="envelope-front"></div>
+        <div class="envelope-flap"></div>
+        <div class="heart-seal">❤️</div>
+      </div>
+
+      <div class="swipe-indicator">
+        <span>Geser / Swipe ke atas</span>
+        <div class="arrow-up">↑</div>
+      </div>
+    </section>
+
+    <!-- SLIDE 2: POLAROID BERSAMA -->
+    <section class="slide slide-2">
+      <div class="polaroid-card main-polaroid">
+        <div class="polaroid-photo">
+          <!-- Ganti link src di bawah dengan foto kalian berdua -->
+          <img src="img3.jpeg" alt="Foto Yoav & Sharon">
+        </div>
+        <div class="polaroid-caption">
+          <span class="neon-text">Nama : Yoav & Sharon</span>
+        </div>
+      </div>
+
+      <div class="swipe-indicator">
+        <span>Geser ke atas lagi</span>
+        <div class="arrow-up">↑</div>
+      </div>
+    </section>
+
+    <!-- SLIDE 3: PROFIL ORANG 1 & ORANG 2 -->
+    <section class="slide slide-3">
+      <h2 class="section-title">Profil Sahabat 🌸</h2>
+      <p class="sub-hint">Pencet foto polaroid untuk melihat biodata</p>
+
+      <div class="profiles-grid">
+        
+        <!-- ORANG 1 -->
+        <div class="profile-item">
+          <div class="polaroid-card mini-polaroid" onclick="toggleBiodata('bio-1')">
+            <div class="polaroid-photo">
+              <!-- Ganti link src dengan foto Orang 1 -->
+              <img src="img2.jpeg" alt="Foto Yoav">
+            </div>
+            <div class="polaroid-caption">
+              <p class="tap-label">Pencet Foto (Orang 1) ✨</p>
+            </div>
+          </div>
+
+          <div class="biodata-box" id="bio-1">
+            <ul>
+              <li><strong>Nama lengkap :</strong> Antonia Yoav</li>
+              <li><strong>Hobi :</strong> mendengarkan musik</li>
+              <li><strong>Instagram :</strong> @antonia.sznn</li>
+              <li><strong>Fun fact :</strong> imut</li>
+              <li><strong>Lagu favorit :</strong> Mac Miller - Cinderella</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- ORANG 2 -->
+        <div class="profile-item">
+          <div class="polaroid-card mini-polaroid" onclick="toggleBiodata('bio-2')">
+            <div class="polaroid-photo">
+              <!-- Ganti link src dengan foto Orang 2 -->
+              <img src="img1.jpeg" alt="Foto Alena">
+            </div>
+            <div class="polaroid-caption">
+              <p class="tap-label">Pencet Foto (Orang 2) ✨</p>
+            </div>
+          </div>
+
+          <div class="biodata-box" id="bio-2">
+            <ul>
+              <li><strong>Nama lengkap :</strong> Alena Sharon</li>
+              <li><strong>Hobi :</strong> melukis dan mendengarkan lagu</li>
+              <li><strong>Instagram :</strong> @alena__sharon</li>
+              <li><strong>Fun fact :</strong> Kalau pergi kemanapun harus bawa minyak telon</li>
+              <li><strong>Lagu favorit :</strong> Untukku - Chrisye</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    function bukaSurat() {
+      document.getElementById('envelope').classList.toggle('open');
+    }
+
+    function toggleBiodata(id) {
+      const box = document.getElementById(id);
+      box.classList.toggle('show');
+    }
+  </script>
+</body>
+</html>
